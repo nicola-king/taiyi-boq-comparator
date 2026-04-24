@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taiyi-boq-comparator"
+version = "1.0.0"
+description = "太一工程量清单对比工具 - 三清单差异分析"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "太一 AGI", email = "taiyi@openclaw.ai"}]
+keywords = ["boq", "工程量清单", "对比", "construction"]
+requires-python = ">=3.10"
+dependencies = ["PyMuPDF>=1.23.0"]
+
+[project.urls]
+Homepage = "https://github.com/nicola-king/taiyi-boq-comparator"
+Repository = "https://github.com/nicola-king/taiyi-boq-comparator"
